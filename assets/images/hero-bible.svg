@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+  <title id="title">Open Bible with a golden flame</title>
+  <desc id="desc">A decorative illustration of an open Bible, a cross, and a warm golden flame.</desc>
+  <defs>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#f8e8b0"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7c85c"/>
+      <stop offset="0.55" stop-color="#ef9d3c"/>
+      <stop offset="1" stop-color="#c9971f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#4f3a13" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <circle cx="320" cy="255" r="210" fill="#fff9e8"/>
+  <path d="M320 100c40 70 13 104-10 137 51-17 83-66 74-125 76 67 119 151 91 230-27 74-87 118-157 118S185 417 166 342c-19-77 25-156 113-232-14 62 9 107 58 137 19-49 21-96-17-147z" fill="url(#flame)" opacity="0.9"/>
+  <g filter="url(#shadow)">
+    <path d="M95 300c77-33 149-26 225 18v145c-77-45-150-49-225-17z" fill="url(#book)" stroke="#8a6418" stroke-width="5"/>
+    <path d="M545 300c-77-33-149-26-225 18v145c77-45 150-49 225-17z" fill="url(#book)" stroke="#8a6418" stroke-width="5"/>
+    <path d="M320 318v145" stroke="#8a6418" stroke-width="5"/>
+    <path d="M140 345c50-15 91-11 135 8M140 380c50-15 91-11 135 8M500 345c-50-15-91-11-135 8M500 380c-50-15-91-11-135 8" fill="none" stroke="#d5bb75" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M307 162h26v48h48v26h-48v85h-26v-85h-48v-26h48z" fill="#fff" opacity="0.96"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" role="img" aria-labelledby="title desc">
+  <title id="title">Church community illustration</title>
+  <desc id="desc">A simple illustration of people gathered around a church building.</desc>
+  <rect width="520" height="380" rx="36" fill="#fff9e8"/>
+  <circle cx="105" cy="242" r="35" fill="#e4bf55"/>
+  <circle cx="415" cy="242" r="35" fill="#ef9d3c"/>
+  <circle cx="185" cy="275" r="29" fill="#c9971f"/>
+  <circle cx="335" cy="275" r="29" fill="#d9ae3f"/>
+  <path d="M196 172h128v128H196z" fill="#fff" stroke="#8a6418" stroke-width="6"/>
+  <path d="M168 178l92-76 92 76" fill="#f8e8b0" stroke="#8a6418" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M247 92h26v45h-26zM229 108h62v22h-62z" fill="#c9971f"/>
+  <path d="M242 236h36v64h-36z" fill="#f8e8b0" stroke="#8a6418" stroke-width="5"/>
+  <path d="M83 279c-26 12-42 33-47 63h138c-5-30-21-51-47-63zM393 279c-26 12-42 33-47 63h138c-5-30-21-51-47-63zM164 306c-21 10-34 27-38 51h118c-4-24-17-41-38-51zM314 306c-21 10-34 27-38 51h118c-4-24-17-41-38-51z" fill="#fff" stroke="#d4af37" stroke-width="4"/>
+</svg>

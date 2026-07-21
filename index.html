@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A welcoming local Apostolic Pentecostal church website presenting our community, Oneness belief, salvation message, contact information, and Bible trivia.">
+  <meta name="author" content="Student Mini-Project">
+  <title>Home | Your Local United Pentecostal Church</title>
+  <link rel="icon" href="assets/images/church-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site-config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Go to home page">
+        <img src="assets/images/church-logo.svg" alt="Gold flame and cross church emblem">
+        <span class="brand-text" data-church-name>Your Local United Pentecostal Church</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation" data-nav-toggle>
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="main-navigation" aria-label="Primary navigation" data-site-nav>
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="beliefs.html">Beliefs</a></li>
+          <li><a href="salvation.html">Salvation</a></li>
+          <li><a href="trivia.html">Bible Trivia</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Faith · Family · Community</span>
+          <h1>Jesus Christ, the God of Abraham.</h1>
+          <p>
+            We are a local Apostolic Pentecostal church committed to biblical truth,
+            compassionate fellowship, and sharing the gospel of Jesus Christ to the whole community.
+          </p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="about.html">Learn about us</a>
+            <a class="btn btn-secondary" href="salvation.html">Explore salvation</a>
+          </div>
+          <p class="dynamic-greeting" data-greeting aria-live="polite">Welcome.</p>
+        </div>
+        <img class="hero-art" src="assets/images/church-logo.svg" alt="Church Logo">
+      </div>
+    </section>
+
+    <section class="info-strip" aria-label="Church information">
+      <div class="container info-grid">
+        <div class="info-item">
+          <strong>Worship with us</strong>
+          <span data-service-sunday></span>
+        </div>
+        <div class="info-item">
+          <strong>Fellowship with us</strong>
+          <span data-service-midweek></span>
+        </div>
+        <div class="info-item">
+          <strong>Visit our church</strong>
+          <span data-church-address></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Our foundation</span>
+        <h2 class="section-title">A simple church centered on Jesus and Scripture</h2>
+        <p class="section-lead">
+          Our faith is shaped by the Bible, the identity of Jesus Christ, the new birth message of Acts 2:38,
+          Holy Christian living, and preparing for Christ's return.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="icon-badge" aria-hidden="true">1</span>
+            <h3>One God</h3>
+            <p>We believe in one God and understand Jesus Christ to be God manifested in flesh.</p>
+            <a href="beliefs.html">Read what we believe</a>
+          </article>
+
+          <article class="card">
+            <span class="icon-badge" aria-hidden="true">✦</span>
+            <h3>One Gospel</h3>
+            <p>We proclaim the death, burial, and resurrection of Jesus Christ and our response of faith.</p>
+            <a href="salvation.html">Study the salvation message</a>
+          </article>
+
+          <article class="card">
+            <span class="icon-badge" aria-hidden="true">❤</span>
+            <h3>One Community</h3>
+            <p>We welcome people to worship, grow, serve, and build meaningful relationships in Christ.</p>
+            <a href="about.html">Meet our church family</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: #fff; border-block: 1px solid var(--border);">
+      <div class="container grid-2" style="align-items: center;">
+        <img src="assets/images/about-community.svg" alt="People gathered around a simple church building">
+        <div>
+          <span class="eyebrow">You are welcome</span>
+          <h2 class="section-title">A place to belong, grow, and serve</h2>
+          <p>
+            Whether you are beginning your faith journey, returning to church, or looking for a community
+            grounded in Scripture, we would be glad to meet you. Our goal is to point every person toward
+            Jesus Christ with truth and love.
+          </p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="contact.html">Contact our church</a>
+            <a class="btn btn-secondary" href="trivia.html">Try Bible trivia</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container cta">
+        <h2>Come and learn with us.</h2>
+        <p>
+          Ask questions, study the Bible, join us in prayer, or send a message. We believe faith should be
+          rooted in Scripture and lived with humility, holiness, and compassion.
+        </p>
+        <a class="btn btn-secondary" href="contact.html">Send us a message</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2 class="footer-title" data-church-name>Your Local United Pentecostal Church</h2>
+        <p>A student mini-project website created with semantic HTML, responsive CSS, JavaScript, and Git.</p>
+      </section>
+      <section>
+        <h2 class="footer-title">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="beliefs.html">What we believe</a></li>
+          <li><a href="distinctives.html">Why we hold the Oneness view</a></li>
+          <li><a href="salvation.html">Salvation matters</a></li>
+          <li><a href="sources.html">Sources and references</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="footer-title">Contact</h2>
+        <ul class="footer-links">
+          <li><a data-church-email href="mailto:yourchurch@example.com">yourchurch@example.com</a></li>
+          <li><a data-church-phone href="tel:+639000000000">+63 900 000 0000</a></li>
+          <li><span data-church-address>Your Church Address, Philippines</span></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span data-current-year></span> <span data-short-name>Your Local Church</span>. Educational mini-project.</div>
+    </div>
+  </footer>
+</body>
+</html>

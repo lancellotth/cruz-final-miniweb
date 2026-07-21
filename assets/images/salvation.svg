@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+  <title id="title">Death, burial, and resurrection illustration</title>
+  <desc id="desc">Three connected gold symbols representing the cross, a tomb, and a rising sun.</desc>
+  <rect width="520" height="360" rx="34" fill="#fff9e8"/>
+  <path d="M84 176h72M156 176h92M272 176h92M388 176h48" stroke="#d4af37" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="176" r="72" fill="#fff" stroke="#c9971f" stroke-width="6"/>
+  <path d="M90 104h20v48h42v20h-42v78H90v-78H48v-20h42z" fill="#8a6418"/>
+  <circle cx="260" cy="176" r="72" fill="#fff" stroke="#c9971f" stroke-width="6"/>
+  <path d="M209 225v-74c0-34 24-58 51-58s51 24 51 58v74z" fill="#f8e8b0" stroke="#8a6418" stroke-width="6"/>
+  <circle cx="270" cy="176" r="29" fill="#fff" stroke="#8a6418" stroke-width="5"/>
+  <circle cx="420" cy="176" r="72" fill="#fff" stroke="#c9971f" stroke-width="6"/>
+  <circle cx="420" cy="176" r="34" fill="#ef9d3c"/>
+  <g stroke="#ef9d3c" stroke-width="8" stroke-linecap="round">
+    <path d="M420 92v-24M420 284v-24M336 176h-24M528 176h-24M361 117l-17-17M496 252l-17-17M479 117l17-17M344 252l17-17"/>
+  </g>
+</svg>
